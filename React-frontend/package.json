@@ -19,7 +19,7 @@
     "dapr": "^0.0.1",
     "dapr-client": "^3.3.1",
     "dns": "^0.2.2",
-    "express": "^4.19.2",
+    "express": "^4.22.0",
     "http2": "^3.3.7",
     "https-browserify": "^1.0.0",
     "net": "^1.0.2",
